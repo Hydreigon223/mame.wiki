@@ -16,7 +16,7 @@ Last updated 12/4/2022
 |------|------|--------|-----------|----------------|
 |midnrun|zr107|yes|_all three courses_|unemulated wheel feedback logic (parallel data port) but doesn't actively check<br><br>has cab linking (k056230)|
 |windheat|zr107|yes|_all three courses_|same as midnrun|
-|jetwave|zr107|yes|_all three courses_|unemulated seat feedback logic (parallel port), bypass with DIP2 off<br><br>has cab linking (k056230)|
+|jetwave|zr107|yes|_all three courses_|unemulated seat feedback logic (parallel port), bypass with DIP2 off<br><br>Missing additional sensor inputs tied to player 2 buttons<br><br>has cab linking (k056230)|
 |gticlub|gticlub|partial|_all three courses_|unemulated wheel feedback logic and gives a "DEVICE ERRROR STEERING WHEEL" because of this (parallel port), bypass with DIP3 on<br><br>brakes are always active during gameplay (adc1038)<br><br>has cab linking (k056230)|
 |thunderh|gticlub|partial|_played to completion_|unemulated gun controls (main and gun I/O bds communicate via k056230 and gun bd logic isn't emulated)<br><br>Gives a "GUN I/F ERROR" shortly in attract, bypass with DIP1 on (k056230)<br><br>can play the game with joystick inputs|
 |slrasslt|gticlub|yes|_played through one loop_||
