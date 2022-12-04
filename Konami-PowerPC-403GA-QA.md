@@ -1,20 +1,22 @@
 ### Konami PowerPC 403GA based system QA
 ***
 Last updated 12/4/2022
-* All sets using the Konami 3d custom k001005 need improved fifo emulation so a hack isn't required to bypass the fifo test
-* All sets using the Konami 3d custom k001005 run at an incorrect refresh rate, cfr MT#8469. Comparing with a Midnight Run pcb recording and Mame side by side, the refresh rate has been approximated to 58.1ish Hz. Screen parameters are likely not correct either.
-* All sets using 3dfx voodoo as its 3d system are lacking important features across other CG board devices. Performance is also a concern (mainly with hangplt, racingj, racingj2, sscope and sscope2)
+* all sets using the Konami 3d custom k001005 need improved fifo emulation so a hack isn't required to bypass the fifo test
+* all sets using the Konami 3d custom k001005 run at an incorrect refresh rate, cfr MT#8469. Comparing with a Midnight Run pcb recording and Mame side by side, the refresh rate has been approximated to 58.1ish Hz. Screen parameters are likely not correct either
+* all sets using 3dfx voodoo as its 3d system are lacking important features across other CG board devices. Performance is also a concern (mainly with hangplt, racingj, racingj2, sscope and sscope2)
+* all sets in gticlub, nwk-tr and hornet have the 'colorful graphics effect' before POST drastically different compared to pcb recordings
+* thrilld and all hornet sets have sort of a 'colorful graphics effect' afterimage in the dsp check during POST. It doesn't do that in pcb recordings
 * k033906 needs to be updated to use the current PCI bus emulation
 * k037122 and k001604 need CRTC emulation
 * konppc consists of spaghetti code assuming the CG board bus I/F is same across all four systems. Needs further testing
-* racingj and thrilld can use up to four pedal-like analog ports (gas, brake, handbrake and clutch) but only three pedals per player are supported in Mame's core, can bypass by setting one of those ports as player 2.
+* racingj and thrilld can use up to four pedal-like analog ports (gas, brake, handbrake and clutch) but only three pedals per player are supported in Mame's core, can bypass by setting one of those ports as player 2
 * k056800 is lacking features that aren't fully understood (volume control for example)
-* later sets using an m68000/k056800/RF5C400 sound system have a tendency to control/alter "m_sound_timer_usec" on the fly (controls the music tempo in all sets but racingj/racingj2 and the time music samples loop in racingj/racingj2). In racingj's case, some music tracks loop properly at 2400 usec while others loop properly at 2800usec. The samples that don't loop properly at these respective rates either prematurely end or have .25-50s of silence before playing the next sample.
+* later sets using an m68000/k056800/RF5C400 sound system have a tendency to control/alter "m_sound_timer_usec" on the fly (controls the music tempo in all sets but racingj/racingj2 and the time music samples loop in racingj/racingj2). In racingj's case, some music tracks loop properly at 2400 usec while others loop properly at 2800usec. The samples that don't loop properly at these respective rates either prematurely end or have .25-50s of silence before playing the next sample
 ## Compatibility table
 ***
 |romset|driver|playable|test status|emulation status|
 |------|------|--------|-----------|----------------|
-|midnrun|zr107|yes|_all three courses_|unemulated wheel feedback logic (parallel data port) but doesn't actively check<br><br>has cab linking (k056230)|
+|midnrun|zr107|yes|_all three courses_|unemulated wheel feedback logic (parallel data port) but doesn't actively check<br><br>tilemap roms in maskrom check mark as bad (deep k056832 issue), cfr MT#7731<br><br>has cab linking (k056230)|
 |windheat|zr107|yes|_all three courses_|same as midnrun|
 |jetwave|zr107|yes|_all three courses_|unemulated seat feedback logic (parallel port), bypass with DIP2 off<br><br>missing additional sensor inputs tied to player 2 buttons<br><br>has cab linking (k056230)|
 |gticlub|gticlub|partial|_all three courses_|unemulated wheel feedback logic and gives a "DEVICE ERRROR STEERING WHEEL" because of this (parallel port), bypass with DIP3 on<br><br>brakes are always active during gameplay (adc1038)<br><br>has cab linking (k056230)|
