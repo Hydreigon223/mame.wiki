@@ -1,1 +1,1 @@
-Welcome to the mame wiki!
+Unofficial testing grounds for arcade systems.
