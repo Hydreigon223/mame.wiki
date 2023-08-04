@@ -1,5 +1,3 @@
-### Konami PowerPC 403GA based system QA
-***
 Last updated 1/26/2023
 * all sets using the Konami 3d custom k001005 need improved fifo emulation so a hack isn't required to bypass the fifo test
 * all sets using the Konami 3d custom k001005 run at an incorrect refresh rate, cfr MT#8469. Comparing with a Midnight Run pcb recording and Mame side by side, the refresh rate has been approximated to 58.1ish Hz. Screen parameters are likely not correct either
