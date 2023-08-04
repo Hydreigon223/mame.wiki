@@ -1,1 +1,1 @@
-Unofficial testing grounds for arcade systems.
+Welcome to Hydreigon's Research Corner. This is an unofficial testing grounds for arcade system emulation.
