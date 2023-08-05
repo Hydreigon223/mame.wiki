@@ -24,7 +24,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Jaleco
 |romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|Method of Linkup|
 |---------|------|---|----------|-----------|------------------------------|------------|
-|bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals<br>I2C-ish|bitbanger?|
+|bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals;I2C-ish|bitbanger?|
 |f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|bitbanger?|
 
 ## Konami
