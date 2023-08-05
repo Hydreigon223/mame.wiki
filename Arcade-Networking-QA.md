@@ -12,9 +12,20 @@ Many arcade systems have a communication feature programmed to talk to another p
 |motofren|atarigx2.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely|bitbanger|
 |spclords<br>rrreveng|atarigx2.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|bitbanger?|
 |tmek|atarigt.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|bitbanger?|
+|metalmx|metalmx.cpp|no|ADSP-2105 (serial port 0)|serial|Non-working driver|bitbanger|
 
 ## Jaleco
 |romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|Method of Linkup|
 |---------|------|---|----------|-----------|------------------------------|------------|
 |bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals<br>I2C-ish|bitbanger?|
 |f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|bitbanger?|
+
+## Konami
+
+## Namco
+
+## Sega
+
+## Taito
+
+## Other/Misc
