@@ -28,6 +28,16 @@ Many arcade systems have a communication feature programmed to talk to another p
 |f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|
 
 ## Konami
+|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|----------|-----------|----------------------------|
+|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Has registers/logic that isn't completely understood|
+|plygonet<br>polynetw|plygonet.cpp|k056230|custom|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
+|thunderh|gticlub.cpp|no|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
+
+
+
+
+
 
 ## Namco
 
