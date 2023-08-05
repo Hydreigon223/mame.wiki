@@ -45,5 +45,10 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Sega
 
 ## Taito
+|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|----------|-----------|----------------------------|
+|wgp<br>dblaxle<br>racingb|wgp.cpp<br>taito_z.cpp|no|uPD72103/5|unknown|Not hooked up entirely|
+|gunbustr|gunbustr.cpp|no|dual port ram|N/A|Likely should be emulated as a dual board system|
+|cbombers<br>groundfx<br>dangcurv<br>sidebs<br>sidebs2|undrfire.cpp<br>groundfx.cpp<br>taitojc.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|
 
 ## Other/Misc
