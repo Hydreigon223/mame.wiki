@@ -3,8 +3,8 @@ Many arcade systems have a communication feature programmed to talk to another p
 * iteagle.cpp gets an honorable mention of using the unconventional dial-up internet to connect to a server for leaderboards. Even then it's not worth going through all the effort for a ridiculously casual game with leaderboards.
 
 ## Atari Games
-|romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|------|---|----------|-----------|--------------------------|
+|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|----------|-----------|----------------------------|
 |racedriv|harddriv.cpp|yes|MC68681|serial|For the most part untested|
 |steeltal|harddriv.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely|
 |roadriot<br>roadriota|atarig42.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely<br>Comm board program dumped but not in MAME source|
@@ -15,15 +15,15 @@ Many arcade systems have a communication feature programmed to talk to another p
 |metalmx|metalmx.cpp|no|ADSP-2105 (serial port 0)|serial|Non-working driver|
 
 ## Gaelco
-|romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|------|---|----------|-----------|--------------------------|
+|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|----------|-----------|----------------------------|
 |speedup<br>surfplnt<br>radikalb|gaelco3d.cpp|no|custom serial controller|serial(multicast)|Likely needs refactoring|
 |rollext|rollext.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
 |atvtrack<br>smshdrive|atvtrack.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
 
 ## Jaleco
-|romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|------|---|----------|-----------|--------------------------|
+|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|----------|-----------|----------------------------|
 |bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals; I2C-ish|
 |f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|
 
