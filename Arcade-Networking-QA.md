@@ -18,8 +18,8 @@ Many arcade systems have a communication feature programmed to talk to another p
 |romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|Method of Linkup|
 |---------|------|---|----------|-----------|------------------------------|------------|
 |speedup<br>surfplnt<br>radikalb|gaelco3d.cpp|no|custom serial controller|serial(multicast)|Likely needs refactoring|bitbanger?|
-|rollext|rollext.cpp|no|custom serial controller|serial(multicast)|likely similar to gaelco3d.cpp|bitbanger?|
-|atvtrack<br>smshdrive|atvtrack.cpp|no|custom serial controller|serial(multicast)|likely similar to gaelco3d.cpp|bitbanger?|
+|rollext|rollext.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|bitbanger?|
+|atvtrack<br>smshdrive|atvtrack.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|bitbanger?|
 
 ## Jaleco
 |romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|Method of Linkup|
