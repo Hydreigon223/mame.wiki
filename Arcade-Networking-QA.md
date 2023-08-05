@@ -30,7 +30,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Konami
 |romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|----------|-----------|----------------------------|
-|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Has registers/logic that isn't completely understood|
+|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood|
 |plygonet<br>polynetw|plygonet.cpp|no|k056230|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
 |thunderh|gticlub.cpp|no|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
 |racingj<br>racingj2<br>thrilld|nwk-tr.cpp<br>hornet.cpp|no|GN676 LAN(custom logic)|ARCNet(multicast)|Network traffic stubbed|
