@@ -5,7 +5,14 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Atari Games
 |romset(s)|driver|supported|Comm Devices/Ports|Communication Type|Notes|Method of Linkup|
 |---------|------|---|----------|-----------|------------------------------|------------|
-|racedriv|harddriv.cpp|yes|MC68681|serial (rs232)||bitbanger|
-|steeltal|harddriv.cpp|no|ADSP-2105 (serial port 0)|serial(rs232)|Not hooked up entirely|bitbanger|
+|racedriv|harddriv.cpp|yes|MC68681|serial|For the most part untested|bitbanger|
+|steeltal|harddriv.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely|bitbanger|
 |roadriot<br>roadriota|atarig42.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely<br>Comm board program dumped but not in MAME source|bitbanger|
 |roadriotb|atarig42.cpp|no|dual port ram (bridged)|N/A|Similar dual board comms setup as f1en and airrescue from segas32.cpp|N/A|
+|motofren|atarigx2.cpp|no|ADSP-2105 (serial port 0)|serial|Not hooked up entirely|bitbanger|
+|spclords<br>rrreveng|atarigx2.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|bitbanger?|
+|tmek|atarigt.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|bitbanger?|
+
+## Jaleco
+|bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals<br>I2Cish|bitbanger?|
+|f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|bitbanger?|
