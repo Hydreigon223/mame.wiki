@@ -60,7 +60,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Taito
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|-|----------|-----------|--------------------------------------|
-|cadash|asuka.cpp|no|2|HD64180RP(z180 based)|serial|Partially hooked; Unsure of how to handle the linking part yet|
+|cadash|asuka.cpp|no|2|HD64180RP(z180 derivative)|serial|Partially hooked; Unsure of how to handle the linking part yet|
 |wgp|wgp.cpp|no|8|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
 |dblaxleul|taito_z.cpp|no|2|uPD72103/5|serial(HDLC/loop)|""|
 |racingb|taito_z.cpp|no|4|uPD72103/5|serial(HDLC/loop)|""|
@@ -76,6 +76,8 @@ Many arcade systems have a communication feature programmed to talk to another p
 |tail2nos|tail2nos.cpp|no|?|ACIA6850|serial|Hooked up but set as loopback for now; Unsure of max number of systems supported|
 |gstriker|gstriker.cpp|no|2|ACIA6850|serial|Hooked up but set as loopback for now|
 |f1gp<br>f1gp2|f1gp.cpp|no|6|ACIA6850|serial(loop)|Hooked up but set as loopback for now|
+|ridhero<br>lbowling<br>trally|neogeo.cpp|no|4|HD6301V1(m6801 derivative)|serial(multicast)|Firmware not dumped except for ridhero prototype using an external rom; Comm device not hooked up|
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
+|roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020)|ARCNet(multicast)|Comm device not hooked up|
 |glpracr2l|zn.cpp|no|?|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
