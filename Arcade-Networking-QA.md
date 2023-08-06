@@ -1,6 +1,5 @@
 Many arcade systems have a communication feature programmed to talk to another pcb for multiplayer. This will list the possible systems that have a network feature with a few exceptions:
 * Any system using ethernet of some sort (e.g. seattle.cpp and vegas.cpp) will not be on this list unless they communicate in some obscure way.
-* iteagle.cpp gets an honorable mention of using the unconventional dial-up internet to connect to a server for leaderboards. Even then it's not worth going through all the effort for a ridiculously casual game with leaderboards.
 * Games that use dual board comms through shared ram technically only counts as one system and shouldn't be networked.
 
 ## Atari Games
@@ -47,6 +46,12 @@ Many arcade systems have a communication feature programmed to talk to another p
 |wcombat|viper.cpp|no|1|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
 
 ## Midway
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|-|----------|-----------|--------------------------------------|
+|crusnusa|midvunit.cpp|no|2|custom|unknown|Designed around keeping the main CPUs in sync; Comm traffic stubbed|
+|crusnwld<br>offroadc|midvunit.cpp|no|4|custom|unknown|Needs multicast support otherwise same as above|
+|crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire(multicast)|Not sure how handle networking between instances with firewire|
+|crusnexo|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire(multicast)|Same as above|
 
 ## Namco
 
@@ -63,7 +68,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |cbombers<br>groundfx|undrfire.cpp<br>groundfx.cpp|no|8|COM20020|ARCNet(multicast)|Comm device not hooked up|
 |dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multicast)|Same as above|
 |gobyrc|taitogn.cpp|no||H8/3062<br>COM20020|ARCNet(multicast)|H8 firmware not dumped otherwise same as above|
-|batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Non-working driver|
+|batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire(multicast)|Comm device not hooked up; Non-working driver|
 
 ## Other/Misc
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
@@ -71,6 +76,6 @@ Many arcade systems have a communication feature programmed to talk to another p
 |tail2nos|tail2nos.cpp|no|?|ACIA6850|serial|Hooked up but set as loopback for now; Unsure of max number of systems supported|
 |gstriker|gstriker.cpp|no|2|ACIA6850|serial|Hooked up but set as loopback for now|
 |f1gp<br>f1gp2|f1gp.cpp|no|6|ACIA6850|serial(loop)|Hooked up but set as loopback for now|
-|wheelfir|wheelfir.cpp|no|2|unknown|unknown|Really unsure how this actually works|
-|skimaxx|skimaxx.cpp|no|2|unknown|unknown|Also unsure how this actually works|
+|wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
+|skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
 |glpracr2l|zn.cpp|no|?|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
