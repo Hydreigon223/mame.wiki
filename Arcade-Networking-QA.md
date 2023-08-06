@@ -1,36 +1,39 @@
 Many arcade systems have a communication feature programmed to talk to another pcb for multiplayer. This will list the possible systems that have a network feature with a few exceptions:
 * Any system using ethernet of some sort (e.g. seattle.cpp and vegas.cpp) will not be on this list unless they communicate in some obscure way.
 * iteagle.cpp gets an honorable mention of using the unconventional dial-up internet to connect to a server for leaderboards. Even then it's not worth going through all the effort for a ridiculously casual game with leaderboards.
+* Games that use dual board comms through shared ram technically only counts as one system and shouldn't be networked.
 
 ## Atari Games
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|---|----------|-----------|------------------------------------|
 |racedriv|harddriv.cpp|yes|2|MC68681|serial|Doesn't link up in current builds|
-|steeltal|harddriv.cpp|no|2|ADSP-2105 (serial port 0)|serial|Not hooked up entirely|
-|roadriot<br>roadriota|atarig42.cpp|no|2|ADSP-2105 (serial port 0)|serial|Not hooked up entirely<br>Comm board program dumped but not in MAME source|
-|roadriotb|atarig42.cpp|no|2|dual port ram (bridged)|N/A|Similar dual board comms setup as f1en and airrescue from segas32.cpp|
-|motofren|atarigx2.cpp|no|2|ADSP-2105 (serial port 0)|serial|Not hooked up entirely; |
-|spclords<br>rrreveng|atarigx2.cpp|no|2|COM20020|ARCNet(multicast)|Not hooked up entirely|
-|tmek|atarigt.cpp|no|6|COM20020|ARCNet(multicast)|Not hooked up entirely|
+|steeltal|harddriv.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device not hooked up|
+|roadriot<br>roadriota|atarig42.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device not hooked up<br>Comm board program dumped but not in MAME source|
+|roadriotb|atarig42.cpp|no|1|dual port ram (bridged)|N/A|Dual board comms not hooked up|
+|motofren|atarigx2.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device and dual board comms not hooked up|
+|spclords<br>rrreveng|atarigx2.cpp|no|2|COM20020|ARCNet(multicast)|Comm device and dual board comms not hooked up|
+|tmek|atarigt.cpp|no|6|COM20020|ARCNet(multicast)|Comm device not hooked up|
 |metalmx|metalmx.cpp|no|2|ADSP-2105 (serial port 0)|serial|Non-working driver|
 
 ## Gaelco
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|---|----------|-----------|------------------------------------|
-|speedup<br>surfplnt<br>radikalb|gaelco3d.cpp|no|custom serial controller|serial(multicast)|Likely needs refactoring|
-|rollext|rollext.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
-|atvtrack<br>smshdrive|atvtrack.cpp|no|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
+|surfplnt<br>radikalb|gaelco3d.cpp|no|2|custom serial controller|serial(multicast)|Comm device likely needs refactoring...|
+|speedup|gaelco3d.cpp|no|4|custom serial controller|serial(multicast)|...as well as multicast support for this game|
+|rollext|rollext.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
+|atvtrack<br>smshdrive|atvtrack.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
 
 ## Jaleco
-|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|-------|---|----------|-----------|----------------------------|
-|bigrun<br>cischeat<br>f1gpstar<br>f1gpstr2|cischeat.cpp|no|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals; I2C-ish|
-|f1superb|ms32.cpp|no|custom|I2C?|Similar system to cischeat.cpp|
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|---|----------|-----------|------------------------------------|
+|bigrun<br>cischeat<br>f1gpstar|cischeat.cpp|no|4|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals; I2C-ish|
+|f1gpstr2|cischeat.cpp|no|8|custom|I2C?|Same as above|
+|f1superb|ms32.cpp|no|8|custom|I2C?|Similar system to cischeat.cpp|
 
 ## Konami
 |romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|----------|-----------|----------------------------|
-|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood|
+|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood; Needs multicasting|
 |plygonet<br>polynetw|plygonet.cpp|no|k056230|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
 |thunderh|gticlub.cpp|no|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
 |racingj<br>racingj2<br>thrilld|nwk-tr.cpp<br>hornet.cpp|no|GN676 LAN(custom logic)|ARCNet(multicast)|Network traffic stubbed|
@@ -39,6 +42,8 @@ Many arcade systems have a communication feature programmed to talk to another p
 |ddrsbm<br>ddrs2k|ksys573.cpp|no|k573dio|ARCNet(multicast)|Network traffic stubbed|
 |code1d<br>gticlub2<br>thrild2<br>xtrial|viper.cpp|no|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
 |wcombat|viper.cpp|no|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
+
+## Midway
 
 ## Namco
 
