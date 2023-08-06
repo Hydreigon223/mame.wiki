@@ -79,5 +79,5 @@ Many arcade systems have a communication feature programmed to talk to another p
 |ridhero<br>lbowling<br>trally|neogeo.cpp|no|4|HD6301V1(m6801 derivative)|serial(multicast)|Firmware not dumped except for ridhero prototype using an external rom; Comm device not hooked up|
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
-|roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020)|ARCNet(multicast)|Comm device not hooked up|
+|roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020|ARCNet(multicast)|Comm device not hooked up|
 |glpracr2l|zn.cpp|no|?|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
