@@ -20,29 +20,29 @@ Many arcade systems have a communication feature programmed to talk to another p
 |surfplnt<br>radikalb|gaelco3d.cpp|no|2|custom serial controller|serial(multicast)|Comm device likely needs refactoring...|
 |speedup|gaelco3d.cpp|no|4|custom serial controller|serial(multicast)|...as well as multicast support for this game|
 |rollext|rollext.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
-|atvtrack<br>smshdrive|atvtrack.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp; Works without networking in Demul|
+|atvtrack<br>smshdrive|atvtrack.cpp|no|2|custom serial controller|serial(multicast)|""|
 
 ## Jaleco
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|---|----------|-----------|------------------------------------|
 |bigrun<br>cischeat<br>f1gpstar|cischeat.cpp|no|4|custom|I2C?|According to f1gpstar's manual, network signals consist of only DATA and CLK signals; I2C-ish|
-|f1gpstr2|cischeat.cpp|no|8|custom|I2C?|Same as above|
+|f1gpstr2|cischeat.cpp|no|8|custom|I2C?|""|
 |f1superb|ms32.cpp|no|8|custom|I2C?|Similar system to cischeat.cpp|
 
 ## Konami
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|-|----------|-----------|--------------------------------------|
 |midnrun<br>windheat<br>jetwave<br>gticlub|zr107.cpp<br>gticlub.cpp|no|4|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood; Needs multicast support|
-|racinfrc|konamigx.cpp|no|8|k056230|ARCNet(multicast)|Same as above|
+|racinfrc|konamigx.cpp|no|8|k056230|ARCNet(multicast)|""|
 |plygonet<br>polynetw|plygonet.cpp|no|4|k056230|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
 |thunderh|gticlub.cpp|no|1|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
 |racingj<br>racingj2|nwk-tr.cpp|no|8|GN676 LAN(custom logic)|ARCNet(multicast)|Network traffic stubbed; Needs multicast support|
-|thrilld|nwk-tr.cpp<br>hornet.cpp|no|4|GN676 LAN(custom logic)|ARCNet(multicast)|Same as above|
+|thrilld|nwk-tr.cpp<br>hornet.cpp|no|4|GN676 LAN(custom logic)|ARCNet(multicast)|""|
 |racjamdx|cobra.cpp|no|8|GY676 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be same as GN676 LAN board|
 |sscope2|hornet.cpp|no|2|GQ931 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
 |ddrsbm<br>ddrs2k|ksys573.cpp|no|4|k573dio|ARCNet(multicast)|Network traffic stubbed; Needs multicast support|
 |gticlub2<br>thrild2<br>xtrial|viper.cpp|no|4|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
-|code1d|viper.cpp|no|2|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
+|code1d|viper.cpp|no|2|FPGA|ARCNet(multicast)|""|
 |wcombat|viper.cpp|no|1|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
 
 ## Midway
@@ -51,7 +51,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |crusnusa|midvunit.cpp|no|2|custom|unknown|Designed around keeping the main CPUs in sync; Comm traffic stubbed|
 |crusnwld<br>offroadc|midvunit.cpp|no|4|custom|unknown|Needs multicast support otherwise same as above|
 |crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire(multicast)|Not sure how handle networking between instances with firewire|
-|crusnexo|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire(multicast)|Same as above|
+|crusnexo|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire(multicast)|""|
 
 ## Namco
 
@@ -62,11 +62,11 @@ Many arcade systems have a communication feature programmed to talk to another p
 |---------|-------|---|-|----------|-----------|--------------------------------------|
 |cadash|asuka.cpp|no|2|HD64180RP(z180 based)|serial|Partially hooked; Unsure of how to handle the linking part yet|
 |wgp|wgp.cpp|no|8|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
-|dblaxleul|taito_z.cpp|no|2|uPD72103/5|serial(HDLC/loop)|Same as above|
-|racingb|taito_z.cpp|no|4|uPD72103/5|serial(HDLC/loop)|Same as above|
+|dblaxleul|taito_z.cpp|no|2|uPD72103/5|serial(HDLC/loop)|""|
+|racingb|taito_z.cpp|no|4|uPD72103/5|serial(HDLC/loop)|""|
 |gunbustr|gunbustr.cpp|no|1|dual port ram|N/A|Likely should be emulated as a dual board system|
 |cbombers<br>groundfx|undrfire.cpp<br>groundfx.cpp|no|8|COM20020|ARCNet(multicast)|Comm device not hooked up|
-|dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multicast)|Same as above|
+|dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multicast)|""|
 |gobyrc|taitogn.cpp|no||H8/3062<br>COM20020|ARCNet(multicast)|H8 firmware not dumped otherwise same as above|
 |batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire(multicast)|Comm device not hooked up; Non-working driver|
 
