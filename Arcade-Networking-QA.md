@@ -41,7 +41,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |racjamdx|cobra.cpp|no|8|GY676 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be same as GN676 LAN board|
 |sscope2|hornet.cpp|no|2|GQ931 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
 |ddrsbm<br>ddrs2k|ksys573.cpp|no|4|k573dio|ARCNet(multicast)|Network traffic stubbed; Needs multicast support|
-|code1d<br>gticlub2<br>thrild2<br>xtrial|viper.cpp|no|4|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
+|gticlub2<br>thrild2<br>xtrial|viper.cpp|no|4|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
 |code1d|viper.cpp|no|2|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
 |wcombat|viper.cpp|no|1|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
 
