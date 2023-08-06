@@ -13,7 +13,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |motofren|atarigx2.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device and dual board comms not hooked up|
 |spclords<br>rrreveng|atarigx2.cpp|no|2|COM20020|ARCNet(multicast)|Comm device and dual board comms not hooked up|
 |tmek|atarigt.cpp|no|6|COM20020|ARCNet(multicast)|Comm device not hooked up|
-|metalmx|metalmx.cpp|no|2|ADSP-2105 (serial port 0)|serial|Non-working driver|
+|metalmx|metalmx.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device not hooked up; Non-working driver|
 
 ## Gaelco
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
@@ -21,7 +21,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |surfplnt<br>radikalb|gaelco3d.cpp|no|2|custom serial controller|serial(multicast)|Comm device likely needs refactoring...|
 |speedup|gaelco3d.cpp|no|4|custom serial controller|serial(multicast)|...as well as multicast support for this game|
 |rollext|rollext.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
-|atvtrack<br>smshdrive|atvtrack.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp|
+|atvtrack<br>smshdrive|atvtrack.cpp|no|2|custom serial controller|serial(multicast)|Likely similar to gaelco3d.cpp; Works without networking in Demul|
 
 ## Jaleco
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
@@ -53,20 +53,24 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Sega
 
 ## Taito
-|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|-------|---|----------|-----------|----------------------------|
-|cadash|asuka.cpp|no|HD64180RP(z180 based)|serial|Partially hooked; Unsure of how to handle the linking part yet|
-|wgp<br>dblaxle<br>racingb|wgp.cpp<br>taito_z.cpp|no|uPD72103/5|serial(HDLC/loop)|Not hooked up entirely|
-|gunbustr|gunbustr.cpp|no|dual port ram|N/A|Likely should be emulated as a dual board system|
-|cbombers<br>groundfx<br>dangcurv<br>sidebs<br>sidebs2|undrfire.cpp<br>groundfx.cpp<br>taitojc.cpp|no|COM20020|ARCNet(multicast)|Not hooked up entirely|
-|gobyrc|taitogn.cpp|no|H8/3062<br>COM20020|ARCNet(multicast)|Not hooked up entirely; H8 firmware not dumped|
-|batlgear<br>batlgr2|taitotz.cpp|no|MD8402<br>MD8412|IEEE1394/Firewire|Not hooked up entirely; Non-working driver|
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|-|----------|-----------|--------------------------------------|
+|cadash|asuka.cpp|no|2|HD64180RP(z180 based)|serial|Partially hooked; Unsure of how to handle the linking part yet|
+|wgp|wgp.cpp|no|8|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
+|dblaxleul|taito_z.cpp|no|2|uPD72103/5|serial(HDLC/loop)|Same as above|
+|racingb|taito_z.cpp|no|4|uPD72103/5|serial(HDLC/loop)|Same as above|
+|gunbustr|gunbustr.cpp|no|1|dual port ram|N/A|Likely should be emulated as a dual board system|
+|cbombers<br>groundfx|undrfire.cpp<br>groundfx.cpp|no|8|COM20020|ARCNet(multicast)|Comm device not hooked up|
+|dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multicast)|Same as above|
+|gobyrc|taitogn.cpp|no||H8/3062<br>COM20020|ARCNet(multicast)|H8 firmware not dumped otherwise same as above|
+|batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Non-working driver|
 
 ## Other/Misc
-|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|-------|---|----------|-----------|----------------------------|
-|tail2nos<br>f1gp<br>f1gp2<br>gstriker|tail2nos.cpp<br>f1gp.cpp<br>gstriker.cpp|no|ACIA6850|serial|Hooked up but set as loopback for now; Untested<br>tail2nos and f1gp network these in a loop up to 6 players|
-|wheelfir|wheelfir.cpp|no|unknown|unknown|Really unsure how this actually works|
-|skimaxx|skimaxx.cpp|no|unknown|unknown|Also unsure how this actually works|
-|gobyrc|taitogn.cpp|no|H8/3062<br>COM20020|ARCNet(multicast)|Not hooked up entirely; H8 firmware not dumped|
-|batlgear<br>batlgr2|taitotz.cpp|no|MD8402<br>MD8412|IEEE1394/Firewire|Not hooked up entirely|
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|-|----------|-----------|--------------------------------------|
+|tail2nos|tail2nos.cpp|no|?|ACIA6850|serial|Hooked up but set as loopback for now; Unsure of max number of systems supported|
+|gstriker|gstriker.cpp|no|2|ACIA6850|serial|Hooked up but set as loopback for now|
+|f1gp<br>f1gp2|f1gp.cpp|no|6|ACIA6850|serial(loop)|Hooked up but set as loopback for now|
+|wheelfir|wheelfir.cpp|no|2|unknown|unknown|Really unsure how this actually works|
+|skimaxx|skimaxx.cpp|no|2|unknown|unknown|Also unsure how this actually works|
+|glpracr2l|zn.cpp|no|?|uPD72103/5|serial(HDLC/loop)|Comm device not hooked up|
