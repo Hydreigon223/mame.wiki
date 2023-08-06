@@ -67,7 +67,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 |gunbustr|gunbustr.cpp|no|1|dual port ram|N/A|Likely should be emulated as a dual board system|
 |cbombers<br>groundfx|undrfire.cpp<br>groundfx.cpp|no|8|COM20020|ARCNet(multicast)|Comm device not hooked up|
 |dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multicast)|""|
-|gobyrc|taitogn.cpp|no||H8/3062<br>COM20020|ARCNet(multicast)|H8 firmware not dumped otherwise same as above|
+|gobyrc|taitogn.cpp|no|4|H8/3062<br>COM20020|ARCNet(multicast)|H8 firmware not dumped otherwise same as above|
 |batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Non-working driver|
 
 ## Other/Misc
