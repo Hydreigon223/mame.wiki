@@ -31,17 +31,20 @@ Many arcade systems have a communication feature programmed to talk to another p
 |f1superb|ms32.cpp|no|8|custom|I2C?|Similar system to cischeat.cpp|
 
 ## Konami
-|romset(s)|driver(s)|supported|Comm Devices/Ports|Communication Type|Notes|
-|---------|-------|---|----------|-----------|----------------------------|
-|racinfrc<br>midnrun<br>windheat<br>jetwave<br>gticlub|konamigx.cpp<br>zr107.cpp<br>gticlub.cpp|no|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood; Needs multicasting|
-|plygonet<br>polynetw|plygonet.cpp|no|k056230|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
-|thunderh|gticlub.cpp|no|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
-|racingj<br>racingj2<br>thrilld|nwk-tr.cpp<br>hornet.cpp|no|GN676 LAN(custom logic)|ARCNet(multicast)|Network traffic stubbed|
-|racjamdx|cobra.cpp|no|GY676 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be same as GN676 LAN board|
-|sscope2|hornet.cpp|no|GQ931 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
-|ddrsbm<br>ddrs2k|ksys573.cpp|no|k573dio|ARCNet(multicast)|Network traffic stubbed|
-|code1d<br>gticlub2<br>thrild2<br>xtrial|viper.cpp|no|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
-|wcombat|viper.cpp|no|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|-|----------|-----------|--------------------------------------|
+|midnrun<br>windheat<br>jetwave<br>gticlub|zr107.cpp<br>gticlub.cpp|no|4|k056230|ARCNet(multicast)|Current implementation lacking some features and some aren't understood; Needs multicast support|
+|racinfrc|konamigx.cpp|no|8|k056230|ARCNet(multicast)|Same as above|
+|plygonet<br>polynetw|plygonet.cpp|no|4|k056230|ARCNet(multicast)|Has 2k network buffer ram instead of 8k like all others|
+|thunderh|gticlub.cpp|no|1|k056230|ARCNet(multicast)|Uses this for gun controls instead of cabinet linking|
+|racingj<br>racingj2|nwk-tr.cpp|no|8|GN676 LAN(custom logic)|ARCNet(multicast)|Network traffic stubbed; Needs multicast support|
+|thrilld|nwk-tr.cpp<br>hornet.cpp|no|4|GN676 LAN(custom logic)|ARCNet(multicast)|Same as above|
+|racjamdx|cobra.cpp|no|8|GY676 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be same as GN676 LAN board|
+|sscope2|hornet.cpp|no|2|GQ931 LAN(custom logic)|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
+|ddrsbm<br>ddrs2k|ksys573.cpp|no|4|k573dio|ARCNet(multicast)|Network traffic stubbed; Needs multicast support|
+|code1d<br>gticlub2<br>thrild2<br>xtrial|viper.cpp|no|4|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
+|code1d|viper.cpp|no|2|FPGA|ARCNet(multicast)|May (unsurprisingly) be similar to previous Konami networking|
+|wcombat|viper.cpp|no|1|FPGA|ARCNet(multicast)|Dual board setup connected using this; Two player versions are exempt|
 
 ## Midway
 
