@@ -5,7 +5,7 @@ Many arcade systems have a communication feature programmed to talk to another p
 ## Atari Games
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|---|----------|-----------|------------------------------------|
-|racedriv|harddriv.cpp|yes|2|MC68681|serial|Doesn't link up in current builds|
+|racedriv|harddriv.cpp|yes|2|MC68681|serial|Set flow control to off, 8 data bits, no parity, 38400 baud and 1 stop bit|
 |steeltal|harddriv.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device not hooked up|
 |roadriot<br>roadriota|atarig42.cpp|no|2|ADSP-2105 (serial port 0)|serial|Comm device not hooked up<br>Comm board program dumped but not in MAME source|
 |roadriotb|atarig42.cpp|no|1|dual port ram (bridged)|N/A|Dual board comms not hooked up|
