@@ -7,7 +7,7 @@ Last updated 1/26/2023
 * k033906 needs to be updated to use the current PCI bus emulation
 * k037122 and k001604 need CRTC emulation
 * konppc consists of spaghetti code assuming the CG board bus I/F is same across all four systems. Needs further testing
-* racingj and thrilld can use up to four pedal-like analog ports (gas, brake, handbrake and clutch) but only three pedals per player are supported in Mame's core, can bypass by setting one of those ports as player 2
+* ~~racingj and thrilld can use up to four pedal-like analog ports (gas, brake, handbrake and clutch) but only three pedals per player are supported in Mame's core, can bypass by setting one of those ports as player 2~~ Fixed.
 * k056800 is lacking features that aren't fully understood (volume control for example)
 * later sets using an m68000/k056800/RF5C400 sound system have a tendency to control/alter "m_sound_timer_usec" on the fly (controls the music tempo in all sets but racingj/racingj2 and the time music samples loop in racingj/racingj2). In racingj's case, some music tracks loop properly at 2400 usec while others loop properly at 2800usec. The samples that don't loop properly at these respective rates either prematurely end or have .25-50s of silence before playing the next sample
 ## Compatibility table
