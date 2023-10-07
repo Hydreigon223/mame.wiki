@@ -90,7 +90,7 @@ A lot of games developed by them (save for three listed below) use a serial base
 |roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020|ARCNet(multidrop)|Comm device not hooked up|
 |glpracr2l|zn.cpp|no|4|uPD72103/5|HDLC(loop)|Comm device not hooked up|
 
-## Other general notes
+## Other general notes/todo
 * General multidrop support isn't implemented. Maybe it should be made into a device so send and receive callbacks can be tied there.
 * Add firewire ports as a device_single_card_slot_interface. Doing so will likely allow linking mame instances daisy chaining comm_remotehost and comm_localhost like with cps2comm.cpp (only for midzeus, namcos23 and taitotz). This can also allow connecting other firewire peripherals.
 * Alternatively, firewire can be networked as multidrop. The only case this is required is the PS2's iLink port for the few games that link >2 systems that way. Fortunately, no arcade games link >2 systems through iLink (Konami Python 1's "I/O" board technically doesn't count).
