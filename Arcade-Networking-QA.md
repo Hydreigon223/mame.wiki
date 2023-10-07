@@ -84,7 +84,7 @@ A lot of games developed by them (save for three listed below) use a serial base
 |ssf2tb|cps2.cpp|yes|4|µPD71051C|serial|See cps2comm.cpp for how communications work. Can only run with 4 players; no more, no less.|
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
-|gtmr2|kaneko16.cpp|no|4|Kaneko TBSOP02 (uPD78324)|unknown|Uses a 16 pin crossover cable (first 8 pins swapped between last 8)<br> for two systems<br>or an additional undocumented comm/repeater board for multidrop.<br>Not sure if either the MCU's serial port or custom logic drives the networking.|
+|gtmr2|kaneko16.cpp|no|4|Kaneko TBSOP02 (uPD78324)|unknown|Uses a 16 pin crossover cable (first 8 pins swapped between last 8) for two systems<br>or an additional undocumented comm/repeater board for multidrop.<br>Not sure if either the MCU's serial port or custom logic drives the networking.|
 |roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020|ARCNet(multidrop)|Comm device not hooked up|
 |glpracr2l|zn.cpp|no|4|uPD72103/5|HDLC(loop)|Comm device not hooked up|
 
