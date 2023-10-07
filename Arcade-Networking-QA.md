@@ -85,7 +85,7 @@ A lot of games developed by them (save for three listed below) use a serial base
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
 |roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020|ARCNet(multidrop)|Comm device not hooked up|
-|glpracr2l|zn.cpp|no|?|uPD72103/5|HDLC(loop)|Comm device not hooked up|
+|glpracr2l|zn.cpp|no|4|uPD72103/5|HDLC(loop)|Comm device not hooked up|
 
 ## Other general notes
 * General multidrop support isn't implemented. Maybe it should be made into a device so send and receive callbacks can be tied there.
