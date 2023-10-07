@@ -79,12 +79,12 @@ A lot of games developed by them (save for three listed below) use a serial base
 |gstriker|gstriker.cpp|no|2|ACIA6850|serial|Needs a different implementation of handling serial traffic through two mame instances.|
 |tail2nos|tail2nos.cpp|no|?|ACIA6850|serial|As above but it's unknown how much max players this game supports|
 |f1gp<br>f1gp2|f1gp.cpp|no|6|ACIA6850|serial(loop)|As above; This different implementation could handle looping in sequential order like with Sega networking|
-|ridhero<br>lbowling<br>trally|neogeo.cpp|no|4|HD6301V1(m6801 derivative)|serial(multidrop)|Firmware not dumped except for ridhero prototype using an external rom; Comm device not hooked up|
+|ridhero<br>lbowling<br>trally|neogeo.cpp|no|4|HD6301V1 (m6801 derivative)|serial(multidrop)|Firmware not dumped except for ridhero prototype using an external rom; Comm device not hooked up|
 |drivedge|itech32.cpp|no|8|M6803|unknown|Needs better overall documentation otherwise unsure of what really drives the network and if network traffic travels between multidrop or loop|
 |ssf2tb|cps2.cpp|yes|4|µPD71051C|serial|See cps2comm.cpp for how communications work. Can only run with 4 players; no more, no less.|
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
-|gtmr2|kaneko16.cpp|no|4|Kaneko TBSOP02<br>(uPD78324)|unknown|Uses a 16 pin crossover cable (first 8 pins swapped between last 8)<br> for two systems<br>or an additional undocumented comm/repeater board for multidrop.<br>Not sure if either the MCU's serial port or custom logic drives the networking.|
+|gtmr2|kaneko16.cpp|no|4|Kaneko TBSOP02 (uPD78324)|unknown|Uses a 16 pin crossover cable (first 8 pins swapped between last 8)<br> for two systems<br>or an additional undocumented comm/repeater board for multidrop.<br>Not sure if either the MCU's serial port or custom logic drives the networking.|
 |roadedge<br>xrally|hng64.cpp|no|4|KL5C80A12<br>COM20020|ARCNet(multidrop)|Comm device not hooked up|
 |glpracr2l|zn.cpp|no|4|uPD72103/5|HDLC(loop)|Comm device not hooked up|
 
