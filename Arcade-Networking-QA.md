@@ -54,7 +54,9 @@ Many arcade systems have a communication feature programmed to talk to one or mo
 |thegrid|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|""|
 
 ## Namco
-A lot of games developed by them (save for three listed below) use a serial based C139 custom for networking. See device page for more info.
+A lot of games developed by them (save for three listed below) use a serial based C139 custom for networking and is in current heavy WIP right now.
+|romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
+|---------|-------|---|-|----------|-----------|--------------------------------------|
 |finfurl2<br>raceon<br>|namcos23.cpp|no|8|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Preliminary driver/device|
 |gunwars|namcos23.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|""|
 
