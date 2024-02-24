@@ -50,15 +50,15 @@ Many arcade systems have a communication feature programmed to talk to one or mo
 |---------|-------|---|-|----------|-----------|--------------------------------------|
 |crusnusa|midvunit.cpp|no|2|custom|unknown|Designed around keeping the main CPUs in sync acting like a CPU mailbox; Comm traffic stubbed|
 |crusnwld<br>offroadc|midvunit.cpp|no|4|custom|unknown|Needs multidrop support otherwise same as above|
-|crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|Comm device in skeletonish status; Preliminary driver|
-|thegrid|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|""|
+|crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394|Comm device in skeletonish status; Preliminary driver|
+|thegrid|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394|""|
 
 ## Namco
 A lot of games developed by them (save for three listed below) use a serial based C139 custom for networking and is in current heavy WIP right now.
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
 |---------|-------|---|-|----------|-----------|--------------------------------------|
-|finfurl2<br>raceon<br>|namcos23.cpp|no|8|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Preliminary driver/device|
-|gunwars|namcos23.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|""|
+|finfurl2<br>raceon<br>|namcos23.cpp|no|8|MD8402<br>MD8412|IEEE1394|Comm device not hooked up; Preliminary driver/device|
+|gunwars|namcos23.cpp|no|4|MD8402<br>MD8412|IEEE1394|""|
 
 ## Sega
 
@@ -73,7 +73,7 @@ A lot of games developed by them (save for three listed below) use a serial base
 |cbombers<br>groundfx|undrfire.cpp<br>groundfx.cpp|no|8|COM20020|ARCNet(multidrop)|Comm device not hooked up|
 |dangcurv<br>sidebs<br>sidebs2|taitojc.cpp|no|4|COM20020|ARCNet(multidrop)|""|
 |gobyrc|taitogn.cpp|no|4|H8/3062<br>COM20020|ARCNet(multidrop)|H8 firmware not dumped otherwise same as above|
-|batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394/Firewire|Comm device not hooked up; Preliminary driver|
+|batlgear<br>batlgr2|taitotz.cpp|no|4|MD8402<br>MD8412|IEEE1394|Comm device not hooked up; Preliminary driver|
 
 ## Other/Misc
 |romset(s)|driver(s)|supported|Max Systems|Comm Devices/Ports|Communication Type|Notes|
@@ -91,6 +91,6 @@ A lot of games developed by them (save for three listed below) use a serial base
 |glpracr2l|zn.cpp|no|4|uPD72103/5|HDLC(loop)|Comm device not hooked up|
 
 ## Other general notes/todo
-* General multidrop support isn't implemented. Maybe it should be made into a device so send and receive callbacks can be tied there.
-* Add firewire ports as a device_single_card_slot_interface. Doing so will likely allow linking mame instances daisy chaining comm_remotehost and comm_localhost like with cps2comm.cpp (only for midzeus, namcos23 and taitotz). This can also allow connecting other firewire peripherals.
-* Alternatively, firewire can be networked as multidrop. The only case this is required is the PS2's iLink port for the few games that link >2 systems that way. Fortunately, no arcade games link >2 systems through iLink (Konami Python 1's "I/O" board technically doesn't count).
+* General multidrop support likely may not be possible. A much better alternative involves setting up a .py script as a relay server to broadcast data to other emulated systems all at once.
+* Add IEEE1394 ports as a device_single_card_slot_interface. Doing so will likely allow linking mame instances daisy chaining comm_remotehost and comm_localhost like with cps2comm.cpp. This can also allow connecting other IEEE1394 peripherals.
+* Alternatively, IEEE1394 can be networked as multidrop through a hub. The only case this is required is the PS2's iLink port for the few games that link >2 systems that way. In that case, the same .py script approach can be used there.
