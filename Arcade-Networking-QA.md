@@ -50,7 +50,7 @@ Many arcade systems have a communication feature programmed to talk to one or mo
 |---------|-------|---|-|----------|-----------|--------------------------------------|
 |crusnusa|midvunit.cpp|no|2|custom|unknown|Designed around keeping the main CPUs in sync acting like a CPU mailbox; Comm traffic stubbed|
 |crusnwld<br>offroadc|midvunit.cpp|no|4|custom|unknown|Needs multidrop support otherwise same as above|
-|crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|Comm device not hooked up; Preliminary driver|
+|crusnexo|midzeus.cpp|no|4|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|Comm device in skeletonish status; Preliminary driver|
 |thegrid|midzeus.cpp|no|6|TSB12LV01A<br>IBM21S850|IEEE1394/Firewire|""|
 
 ## Namco
@@ -82,7 +82,7 @@ A lot of games developed by them (save for three listed below) use a serial base
 |tail2nos|tail2nos.cpp|no|?|ACIA6850|serial|As above but it's unknown how much max players this game supports|
 |f1gp<br>f1gp2|f1gp.cpp|no|6|ACIA6850|serial(loop)|As above; This different implementation could handle looping in sequential order like with Sega networking|
 |ridhero<br>lbowling<br>trally|neogeo.cpp|no|4|HD6301V1 (m6801 derivative)|serial(multidrop)|Firmware not dumped except for ridhero prototype using an external rom; Comm device not hooked up|
-|drivedge|itech32.cpp|no|8|M6803|unknown|Needs better overall documentation otherwise unsure of what really drives the network and if network traffic travels between multidrop or loop|
+|drivedge|itech32.cpp|no|8|M6803|unknown(multidrop)|Unsure what area of comm cpu drives the network; Verified to link over multidrop according to manual|
 |ssf2tb|cps2.cpp|yes|4|µPD71051C|serial|See cps2comm.cpp for how communications work. Can only run with 4 players; no more, no less.|
 |wheelfir|wheelfir.cpp|no|2|custom|unknown|Really unsure how this actually works|
 |skimaxx|skimaxx.cpp|no|2|custom|unknown|Also unsure how this actually works|
